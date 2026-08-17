@@ -1,0 +1,15 @@
+# Ignore IDE/Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# In case dependencies or env files are accidentally placed at the root
+node_modules/
+.env
+.env.*
