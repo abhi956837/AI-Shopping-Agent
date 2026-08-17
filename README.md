@@ -1,5 +1,7 @@
 # 🛒 AI Shopping Agent (Aria)
 
+🟢 **Live Demo:** [https://ai-shopping-agent-s4pi.vercel.app/](https://ai-shopping-agent-s4pi.vercel.app/)
+
 A cutting-edge, full-stack e-commerce platform featuring an integrated **Agentic AI Shopping Assistant**. The assistant, Aria, acts as a personalized shopping concierge that interacts with a live MongoDB database to help users find products, compare items, and manage their shopping carts directly through natural conversation.
 
 ## ✨ Features
